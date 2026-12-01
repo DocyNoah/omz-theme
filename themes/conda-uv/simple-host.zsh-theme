@@ -26,9 +26,9 @@ prompt_uv() {
   fi
 }
 
-# Show the current host.
+# Show SERVER_ALIAS when set in ~/.zshrc, otherwise the host name.
 prompt_host() {
-  echo "%{$fg[yellow]%}%m%{$reset_color%} "
+  echo "%{$fg[yellow]%}${SERVER_ALIAS:-%m}%{$reset_color%} "
 }
 
 # Show the current path. Red for root, green for other users.
